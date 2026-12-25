@@ -75,7 +75,7 @@ For the demo video, a second lesson was made the same way for 愛 (love), 忍 (e
 
 ## Tests (LEAF)
 
-The LEAF scenarios are in `Assets/Tests` and run in the preview (LEAF 2.0.2). Run them from the LEAF panel in Lens Studio, or ask a coding agent to run them through the Lens Studio MCP. `c1-walk-around` fails unless the preview camera moves at least 30 cm during its 20 seconds of sampling, so move the camera while it runs (WASD or `MovePreviewCamera`). The results appear in the Lens Studio log as `PASSED:` lines.
+The LEAF scenarios are in `Assets/Tests` and run in the preview (LEAF 2.0.2). Run them from the LEAF panel in Lens Studio, or ask a coding agent to run them through the Lens Studio MCP. `c1-walk-around` fails unless the preview camera gets at least 30 cm away from where it started during its 20 seconds of sampling, so move the camera while it runs (WASD or `MovePreviewCamera`). The results appear in the Lens Studio log as `PASSED:` lines.
 
 | Scenario | What it checks | Recorded result |
 |---|---|---|
